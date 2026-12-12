@@ -1,30 +1,15 @@
 # New Human School
 
-*Learn to read the old world.*
+Learn to read the old world.
 
-Start with *Burn Math Class*, or start with an ox and a house. Follow them into the alphabet. Or learn enough cuneiform to make sense of the first lines of *Gilgamesh*.
+**[Burn Math Class](https://www.hachettebookgroup.com/titles/jason-wilkes/burn-math-class/9780465073818/)**. Beginning on the first page, mathematics does not exist.
 
-[Visit new-human-school.org](https://new-human-school.org) · [See also — New Human Shell](https://github.com/new-human-shell)
+Or start with an ox and a house. Follow them into [the alphabet](https://github.com/new-human-school/the-alphabet). Learn enough [cuneiform](https://github.com/new-human-school/a-taste-of-cun) to make sense of the first lines of *Gilgamesh*.
 
-## Human minds
+[new-human-school.org](https://new-human-school.org/) · [The Root Enterprise](https://thedynamiclinker.com/)
 
-| | Organization | Work |
-| --- | --- | --- |
-| Core | [The Book of We](https://github.com/the-book-of-we) | We The Nameless |
-| Stdlib | **New Human School** | Curriculum |
-| Extern | [Old World Books](https://github.com/old-world-books) | Editions |
+## Repositories
 
-[The Root Enterprise](https://thedynamiclinker.com/) · [LD](https://github.com/thedynamiclinker)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://new-human-school.org/images/shower-shoes-white-transparent.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://new-human-school.org/images/shower-shoes-black-transparent.png">
-  <img src="https://new-human-school.org/images/shower-shoes-black-on-white.png" width="520" height="316" alt="Hand-drawn translation from Chinese to English. 少兒書, pronounced Shào'ér shū, translates to Children's Books.">
-</picture>
-
-## Public repositories
-
-- [.github](https://github.com/new-human-school/.github)
 - [a-taste-of-cun](https://github.com/new-human-school/a-taste-of-cun)
 - [heisig](https://github.com/new-human-school/heisig)
 - [new-human-school.github.io](https://github.com/new-human-school/new-human-school.github.io)
