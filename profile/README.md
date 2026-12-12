@@ -4,15 +4,15 @@
 
 Start with *Burn Math Class*, or start with an ox and a house. Follow them into the alphabet. Or learn enough cuneiform to make sense of the first lines of *Gilgamesh*.
 
-[Visit new-human-school.org](https://new-human-school.org) · [See also — New Human Shell](https://github.com/the-third-mountain)
+[Visit new-human-school.org](https://new-human-school.org) · [See also — New Human Shell](https://github.com/new-human-shell)
 
 ## Human minds
 
 | | Organization | Work |
 | --- | --- | --- |
-| Core | [The Book of We](https://github.com/logos-demos) | We The Nameless |
+| Core | [The Book of We](https://github.com/the-book-of-we) | We The Nameless |
 | Stdlib | **New Human School** | Curriculum |
-| Extern | [Old World Books](https://github.com/the-old-books) | Editions |
+| Extern | [Old World Books](https://github.com/old-world-books) | Editions |
 
 [The Root Enterprise](https://thedynamiclinker.com/) · [LD](https://github.com/thedynamiclinker)
 
@@ -24,9 +24,9 @@ Start with *Burn Math Class*, or start with an ox and a house. Follow them into 
 
 ## Public repositories
 
-- [.github](https://github.com/shower-shoes/.github)
-- [a-taste-of-cun](https://github.com/shower-shoes/a-taste-of-cun)
-- [heisig](https://github.com/shower-shoes/heisig)
-- [new-human-school.github.io](https://github.com/shower-shoes/shower-shoes.github.io)
-- [the-alphabet](https://github.com/shower-shoes/the-alphabet)
-- [the-big-ld-dict](https://github.com/shower-shoes/the-big-ld-dict)
+- [.github](https://github.com/new-human-school/.github)
+- [a-taste-of-cun](https://github.com/new-human-school/a-taste-of-cun)
+- [heisig](https://github.com/new-human-school/heisig)
+- [new-human-school.github.io](https://github.com/new-human-school/new-human-school.github.io)
+- [the-alphabet](https://github.com/new-human-school/the-alphabet)
+- [the-big-ld-dict](https://github.com/new-human-school/the-big-ld-dict)
