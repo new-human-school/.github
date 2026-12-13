@@ -12,6 +12,5 @@ Or start with an ox and a house. Follow them into [the alphabet](https://github.
 
 - [a-taste-of-cun](https://github.com/new-human-school/a-taste-of-cun)
 - [heisig](https://github.com/new-human-school/heisig)
-- [new-human-school.github.io](https://github.com/new-human-school/new-human-school.github.io)
 - [the-alphabet](https://github.com/new-human-school/the-alphabet)
 - [the-big-ld-dict](https://github.com/new-human-school/the-big-ld-dict)
